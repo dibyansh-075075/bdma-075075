@@ -1,0 +1,324 @@
+MongoDB server 7.0.22
+
+RAW SAMPLE — O002
+{
+  "_id": "O002",
+  "orderedAt": "2026-11-20T18:05:00.000Z",
+  "status": "Completed",
+  "paymentMethod": "Cash",
+  "items": [
+    {
+      "menuItemId": "M02",
+      "quantity": "2",
+      "unitPriceInr": 60
+    }
+  ]
+}
+
+BEFORE CLEANING
+{
+  "rows": 105,
+  "duplicates": 1,
+  "missingRequired": 1,
+  "inconsistentTypes": 1,
+  "invalidDates": 1,
+  "outsideServiceHours": 0,
+  "invalidCategories": 1,
+  "invalidRanges": 1,
+  "brokenReferences": 1
+}
+
+CLEANING LOG
+[
+  {
+    "orderId": "O002",
+    "action": "Converted quantity text to integer"
+  },
+  {
+    "orderId": "O003",
+    "action": "Quarantined: missingRequired"
+  },
+  {
+    "orderId": "O004",
+    "action": "Quarantined: inconsistentTypes, invalidDates"
+  },
+  {
+    "orderId": "O005",
+    "action": "Standardized status to Completed"
+  },
+  {
+    "orderId": "O006",
+    "action": "Quarantined: invalidRanges"
+  },
+  {
+    "orderId": "O007",
+    "action": "Quarantined: brokenReferences"
+  },
+  {
+    "orderId": "O001",
+    "action": "Removed exact duplicate"
+  }
+]
+
+AFTER CLEANING
+{
+  "rows": 100,
+  "duplicates": 0,
+  "missingRequired": 0,
+  "inconsistentTypes": 0,
+  "invalidDates": 0,
+  "outsideServiceHours": 0,
+  "invalidCategories": 0,
+  "invalidRanges": 0,
+  "brokenReferences": 0
+}
+
+INVALID MENU DOCUMENTS
+0
+
+INSERT MENU
+{
+  "acknowledged": true,
+  "insertedIds": {
+    "0": "M01",
+    "1": "M02",
+    "2": "M03",
+    "3": "M04",
+    "4": "M05",
+    "5": "M06",
+    "6": "M07",
+    "7": "M08",
+    "8": "M09",
+    "9": "M10"
+  }
+}
+
+INSERT ORDERS
+{
+  "acknowledged": true,
+  "insertedIds": {
+    "0": "O001",
+    "1": "O002",
+    "2": "O005",
+    "3": "O008",
+    "4": "O009",
+    "5": "O010",
+    "6": "O011",
+    "7": "O012",
+    "8": "O013",
+    "9": "O014",
+    "10": "O015",
+    "11": "O016",
+    "12": "O017",
+    "13": "O018",
+    "14": "O019",
+    "15": "O020",
+    "16": "O021",
+    "17": "O022",
+    "18": "O023",
+    "19": "O024",
+    "20": "O025",
+    "21": "O026",
+    "22": "O027",
+    "23": "O028",
+    "24": "O029",
+    "25": "O030",
+    "26": "O031",
+    "27": "O032",
+    "28": "O033",
+    "29": "O034",
+    "30": "O035",
+    "31": "O036",
+    "32": "O037",
+    "33": "O038",
+    "34": "O039",
+    "35": "O040",
+    "36": "O041",
+    "37": "O042",
+    "38": "O043",
+    "39": "O044",
+    "40": "O045",
+    "41": "O046",
+    "42": "O047",
+    "43": "O048",
+    "44": "O049",
+    "45": "O050",
+    "46": "O051",
+    "47": "O052",
+    "48": "O053",
+    "49": "O054",
+    "50": "O055",
+    "51": "O056",
+    "52": "O057",
+    "53": "O058",
+    "54": "O059",
+    "55": "O060",
+    "56": "O061",
+    "57": "O062",
+    "58": "O063",
+    "59": "O064",
+    "60": "O065",
+    "61": "O066",
+    "62": "O067",
+    "63": "O068",
+    "64": "O069",
+    "65": "O070",
+    "66": "O071",
+    "67": "O072",
+    "68": "O073",
+    "69": "O074",
+    "70": "O075",
+    "71": "O076",
+    "72": "O077",
+    "73": "O078",
+    "74": "O079",
+    "75": "O080",
+    "76": "O081",
+    "77": "O082",
+    "78": "O083",
+    "79": "O084",
+    "80": "O085",
+    "81": "O086",
+    "82": "O087",
+    "83": "O088",
+    "84": "O089",
+    "85": "O090",
+    "86": "O091",
+    "87": "O092",
+    "88": "O093",
+    "89": "O094",
+    "90": "O095",
+    "91": "O096",
+    "92": "O097",
+    "93": "O098",
+    "94": "O099",
+    "95": "O100",
+    "96": "O101",
+    "97": "O102",
+    "98": "O103",
+    "99": "O104"
+  }
+}
+
+SAMPLE MENU DOCUMENT
+{
+  "_id": "M01",
+  "name": "Masala Maggi",
+  "category": "Snack",
+  "priceInr": 45
+}
+
+SAMPLE ORDER DOCUMENT
+{
+  "_id": "O001",
+  "orderedAt": {
+    "$date": "2026-11-20T17:00:00Z"
+  },
+  "status": "Completed",
+  "paymentMethod": "UPI",
+  "items": [
+    {
+      "menuItemId": "M01",
+      "quantity": 1,
+      "unitPriceInr": 45
+    },
+    {
+      "menuItemId": "M03",
+      "quantity": 1,
+      "unitPriceInr": 15
+    }
+  ]
+}
+
+Q1 — Latest five completed UPI orders
+[
+  {
+    "_id": "O103",
+    "orderedAt": {
+      "$date": "2026-12-07T17:00:00Z"
+    },
+    "paymentMethod": "UPI"
+  },
+  {
+    "_id": "O101",
+    "orderedAt": {
+      "$date": "2026-12-06T21:20:00Z"
+    },
+    "paymentMethod": "UPI"
+  },
+  {
+    "_id": "O099",
+    "orderedAt": {
+      "$date": "2026-12-06T19:10:00Z"
+    },
+    "paymentMethod": "UPI"
+  },
+  {
+    "_id": "O097",
+    "orderedAt": {
+      "$date": "2026-12-06T17:00:00Z"
+    },
+    "paymentMethod": "UPI"
+  },
+  {
+    "_id": "O095",
+    "orderedAt": {
+      "$date": "2026-12-05T21:20:00Z"
+    },
+    "paymentMethod": "UPI"
+  }
+]
+
+Q2 — Counts
+{
+  "menu": 10,
+  "orders": 100,
+  "completed": 84,
+  "cancelled": 16
+}
+
+Q3 — Orders containing at least two teas on the same line
+[
+  {
+    "_id": "O011"
+  },
+  {
+    "_id": "O015"
+  },
+  {
+    "_id": "O023"
+  },
+  {
+    "_id": "O027"
+  },
+  {
+    "_id": "O047"
+  },
+  {
+    "_id": "O057"
+  },
+  {
+    "_id": "O077"
+  },
+  {
+    "_id": "O087"
+  }
+]
+
+Q4 — Completed-order units and sales by menu category
+[
+  {
+    "_id": "Snack",
+    "units": 100,
+    "salesInr": 5400
+  },
+  {
+    "_id": "Beverage",
+    "units": 77,
+    "salesInr": 2790
+  }
+]
+
+Q5 — Broken references after loading
+[]
+
