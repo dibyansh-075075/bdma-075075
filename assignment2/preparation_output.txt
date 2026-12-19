@@ -1,0 +1,22 @@
+{
+  "audit": {
+    "rawLines": 1500,
+    "blankRows": 0,
+    "missingFieldRows": 0,
+    "exactDuplicateRows": 0,
+    "invalidRows": 0,
+    "whitespaceAdjustedRows": 0,
+    "handkerchiefLabelsCorrected": 198,
+    "negativeProfitLinesRetained": 503,
+    "cleanLines": 1500,
+    "multiCategorySubcategories": 0
+  },
+  "orderCount": 500,
+  "totals": {
+    "salesMinor": 43150200,
+    "profitMinor": 2395500,
+    "quantity": 5615
+  },
+  "subcategoryCount": 17,
+  "observedPairs": 136
+}

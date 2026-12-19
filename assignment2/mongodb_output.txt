@@ -1,0 +1,407 @@
+LOADED AND RECONCILED
+{
+  "mongodbVersion": "7.0.22",
+  "lines": 1500,
+  "orders": 500,
+  "sales": 431502,
+  "profit": 23955,
+  "quantity": 5615
+}
+
+P1 — PROFITABILITY REVIEW THRESHOLDS
+{
+  "medianSubcategorySales": 21728,
+  "overallMarginPct": 5.551538579195461
+}
+
+P1 — ALL SUBCATEGORIES WITH REVIEW FLAGS
+[
+  {
+    "category": "Electronics",
+    "subcategory": "Printers",
+    "sales": 58252,
+    "profit": 5964,
+    "marginPct": 10.24,
+    "review": false
+  },
+  {
+    "category": "Furniture",
+    "subcategory": "Bookcases",
+    "sales": 56861,
+    "profit": 4888,
+    "marginPct": 8.6,
+    "review": false
+  },
+  {
+    "category": "Clothing",
+    "subcategory": "Saree",
+    "sales": 53511,
+    "profit": 352,
+    "marginPct": 0.66,
+    "review": true
+  },
+  {
+    "category": "Electronics",
+    "subcategory": "Phones",
+    "sales": 46119,
+    "profit": 2207,
+    "marginPct": 4.79,
+    "review": true
+  },
+  {
+    "category": "Electronics",
+    "subcategory": "Electronic Games",
+    "sales": 39168,
+    "profit": -1236,
+    "marginPct": -3.16,
+    "review": true
+  },
+  {
+    "category": "Furniture",
+    "subcategory": "Chairs",
+    "sales": 34222,
+    "profit": 577,
+    "marginPct": 1.69,
+    "review": true
+  },
+  {
+    "category": "Clothing",
+    "subcategory": "Trousers",
+    "sales": 30039,
+    "profit": 2847,
+    "marginPct": 9.48,
+    "review": false
+  },
+  {
+    "category": "Furniture",
+    "subcategory": "Tables",
+    "sales": 22614,
+    "profit": -4011,
+    "marginPct": -17.74,
+    "review": true
+  },
+  {
+    "category": "Electronics",
+    "subcategory": "Accessories",
+    "sales": 21728,
+    "profit": 3559,
+    "marginPct": 16.38,
+    "review": false
+  },
+  {
+    "category": "Clothing",
+    "subcategory": "Stole",
+    "sales": 18546,
+    "profit": 2559,
+    "marginPct": 13.8,
+    "review": false
+  },
+  {
+    "category": "Clothing",
+    "subcategory": "Handkerchief",
+    "sales": 14608,
+    "profit": 2098,
+    "marginPct": 14.36,
+    "review": false
+  },
+  {
+    "category": "Furniture",
+    "subcategory": "Furnishings",
+    "sales": 13484,
+    "profit": 844,
+    "marginPct": 6.26,
+    "review": false
+  },
+  {
+    "category": "Clothing",
+    "subcategory": "Shirt",
+    "sales": 7555,
+    "profit": 1131,
+    "marginPct": 14.97,
+    "review": false
+  },
+  {
+    "category": "Clothing",
+    "subcategory": "T-shirt",
+    "sales": 7382,
+    "profit": 1500,
+    "marginPct": 20.32,
+    "review": false
+  },
+  {
+    "category": "Clothing",
+    "subcategory": "Kurti",
+    "sales": 3361,
+    "profit": 181,
+    "marginPct": 5.39,
+    "review": false
+  },
+  {
+    "category": "Clothing",
+    "subcategory": "Leggings",
+    "sales": 2106,
+    "profit": 260,
+    "marginPct": 12.35,
+    "review": false
+  },
+  {
+    "category": "Clothing",
+    "subcategory": "Skirt",
+    "sales": 1946,
+    "profit": 235,
+    "marginPct": 12.08,
+    "review": false
+  }
+]
+
+P2 — MOST FREQUENT PAIRS
+[
+  {
+    "a": "Handkerchief",
+    "b": "Stole",
+    "aOrders": 138,
+    "bOrders": 157,
+    "together": 59,
+    "supportPct": 11.8,
+    "lift": 1.361580356318656
+  },
+  {
+    "a": "Saree",
+    "b": "Stole",
+    "aOrders": 156,
+    "bOrders": 157,
+    "together": 58,
+    "supportPct": 11.6,
+    "lift": 1.1840601012575536
+  },
+  {
+    "a": "Handkerchief",
+    "b": "Saree",
+    "aOrders": 138,
+    "bOrders": 156,
+    "together": 46,
+    "supportPct": 9.2,
+    "lift": 1.0683760683760684
+  },
+  {
+    "a": "Accessories",
+    "b": "Saree",
+    "aOrders": 65,
+    "bOrders": 156,
+    "together": 31,
+    "supportPct": 6.2,
+    "lift": 1.5285996055226825
+  },
+  {
+    "a": "Phones",
+    "b": "Saree",
+    "aOrders": 71,
+    "bOrders": 156,
+    "together": 31,
+    "supportPct": 6.2,
+    "lift": 1.3994221740700614
+  }
+]
+
+P2 — BUNDLE CANDIDATES (AT LEAST 25 ORDERS AND LIFT ABOVE 1)
+[
+  {
+    "a": "Saree",
+    "b": "Skirt",
+    "aOrders": 156,
+    "bOrders": 56,
+    "together": 28,
+    "supportPct": 5.6,
+    "lift": 1.6025641025641026
+  },
+  {
+    "a": "Accessories",
+    "b": "Saree",
+    "aOrders": 65,
+    "bOrders": 156,
+    "together": 31,
+    "supportPct": 6.2,
+    "lift": 1.5285996055226825
+  },
+  {
+    "a": "Electronic Games",
+    "b": "Handkerchief",
+    "aOrders": 73,
+    "bOrders": 138,
+    "together": 29,
+    "supportPct": 5.8,
+    "lift": 1.4393488187413144
+  },
+  {
+    "a": "Handkerchief",
+    "b": "Shirt",
+    "aOrders": 138,
+    "bOrders": 66,
+    "together": 26,
+    "supportPct": 5.2,
+    "lift": 1.427316644707949
+  },
+  {
+    "a": "Phones",
+    "b": "Saree",
+    "aOrders": 71,
+    "bOrders": 156,
+    "together": 31,
+    "supportPct": 6.2,
+    "lift": 1.3994221740700614
+  },
+  {
+    "a": "Accessories",
+    "b": "Handkerchief",
+    "aOrders": 65,
+    "bOrders": 138,
+    "together": 25,
+    "supportPct": 5,
+    "lift": 1.3935340022296545
+  },
+  {
+    "a": "Printers",
+    "b": "Stole",
+    "aOrders": 67,
+    "bOrders": 157,
+    "together": 29,
+    "supportPct": 5.8,
+    "lift": 1.3784580283296892
+  },
+  {
+    "a": "Handkerchief",
+    "b": "Stole",
+    "aOrders": 138,
+    "bOrders": 157,
+    "together": 59,
+    "supportPct": 11.8,
+    "lift": 1.361580356318656
+  },
+  {
+    "a": "Accessories",
+    "b": "Stole",
+    "aOrders": 65,
+    "bOrders": 157,
+    "together": 27,
+    "supportPct": 5.4,
+    "lift": 1.3228809407153357
+  },
+  {
+    "a": "Saree",
+    "b": "Shirt",
+    "aOrders": 156,
+    "bOrders": 66,
+    "together": 27,
+    "supportPct": 5.4,
+    "lift": 1.3111888111888113
+  },
+  {
+    "a": "Shirt",
+    "b": "Stole",
+    "aOrders": 66,
+    "bOrders": 157,
+    "together": 27,
+    "supportPct": 5.4,
+    "lift": 1.3028372900984366
+  },
+  {
+    "a": "Chairs",
+    "b": "Saree",
+    "aOrders": 64,
+    "bOrders": 156,
+    "together": 26,
+    "supportPct": 5.2,
+    "lift": 1.3020833333333333
+  },
+  {
+    "a": "Printers",
+    "b": "Saree",
+    "aOrders": 67,
+    "bOrders": 156,
+    "together": 27,
+    "supportPct": 5.4,
+    "lift": 1.2916188289322619
+  },
+  {
+    "a": "Saree",
+    "b": "T-shirt",
+    "aOrders": 156,
+    "bOrders": 70,
+    "together": 28,
+    "supportPct": 5.6,
+    "lift": 1.2820512820512822
+  },
+  {
+    "a": "Stole",
+    "b": "T-shirt",
+    "aOrders": 157,
+    "bOrders": 70,
+    "together": 27,
+    "supportPct": 5.4,
+    "lift": 1.2283894449499546
+  },
+  {
+    "a": "Bookcases",
+    "b": "Saree",
+    "aOrders": 72,
+    "bOrders": 156,
+    "together": 27,
+    "supportPct": 5.4,
+    "lift": 1.2019230769230769
+  },
+  {
+    "a": "Electronic Games",
+    "b": "Saree",
+    "aOrders": 73,
+    "bOrders": 156,
+    "together": 27,
+    "supportPct": 5.4,
+    "lift": 1.1854583772391991
+  },
+  {
+    "a": "Saree",
+    "b": "Stole",
+    "aOrders": 156,
+    "bOrders": 157,
+    "together": 58,
+    "supportPct": 11.6,
+    "lift": 1.1840601012575536
+  },
+  {
+    "a": "Electronic Games",
+    "b": "Stole",
+    "aOrders": 73,
+    "bOrders": 157,
+    "together": 27,
+    "supportPct": 5.4,
+    "lift": 1.1779076869383125
+  },
+  {
+    "a": "Bookcases",
+    "b": "Stole",
+    "aOrders": 72,
+    "bOrders": 157,
+    "together": 26,
+    "supportPct": 5.2,
+    "lift": 1.1500353857041754
+  },
+  {
+    "a": "Handkerchief",
+    "b": "Saree",
+    "aOrders": 138,
+    "bOrders": 156,
+    "together": 46,
+    "supportPct": 9.2,
+    "lift": 1.0683760683760684
+  }
+]
+
+RECONCILIATION PASSED
+{
+  "subcategories": 17,
+  "distinctOrders": 500,
+  "observedPairs": 136,
+  "bundleCandidates": 21,
+  "independentCsvChecks": true
+}
+
